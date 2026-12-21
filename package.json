@@ -75,8 +75,8 @@
   },
   "devDependencies": {
     "axe-core": "4.14.1",
-    "playwright-core": "1.66.0",
-    "style-dictionary": "^5.8.0",
+    "playwright-core": "1.66.1",
+    "style-dictionary": "^5.8.1",
     "subset-font": "^2.10.0"
   },
   "overrides": {
